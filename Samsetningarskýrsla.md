@@ -19,7 +19,8 @@ getur líka sett ssd í botnin á kassanum.
 svo setjum við rammið (1 eða 2) í sama litarseríu.
 svo tökum við snúrurnar á alla sýna staða (Allir pinnar líta öðruvísi út á álagi)
 ### Listi yfir vélbúnað
-Meðan við hvað stendur á B8 Anniversary edition
+#Meðan við hvað stendur á B8 Anniversary edition
+
 Platform 
 •	 ATX Form Factor
 •	 Solid Capacitor design
