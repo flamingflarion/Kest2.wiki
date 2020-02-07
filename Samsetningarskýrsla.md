@@ -4,22 +4,22 @@
 
 ## Lýsing á samsetningu
 
-það þarf allt að vera ótengt rafmagni annars er ekki hægt að samsetja.
-Náði í amper band og setti það á. Skrúar út stóru skrúrunar sem voru að halda kassanum opnum.
-skrúar af skrúfurnar sem halda batterí fast. tekur svo allar snúrur sem eru tengdar við batterí út.
-Næst kemur ssd, það eru skrúfur á botninum af kassanum sem þarf að skrúfa af. svo tekuru bara allar tengingar úr.
-þegar við kláruðum að taka ssd úr, þá tökum við snúronum úr móðurborðinu. 
-Svo skrúar þú viftuna úr móðurborðinu þá sýnist Cpu
-svo þarftu að þrífa á viftu og innan á Cpu,
-þegar allt það er búið þá
-setjum við viftuna á móðurborðinu
+# það þarf allt að vera ótengt rafmagni annars er ekki hægt að samsetja.
+# Náði í amper band og setti það á. Skrúar út stóru skrúrunar sem voru að halda kassanum opnum.
+# skrúar af skrúfurnar sem halda batterí fast. tekur svo allar snúrur sem eru tengdar við batterí út.
+# Næst kemur ssd, það eru skrúfur á botninum af kassanum sem þarf að skrúfa af. svo tekuru bara allar tengingar úr.
+# þegar við kláruðum að taka ssd úr, þá tökum við snúronum úr móðurborðinu. 
+# Svo skrúar þú viftuna úr móðurborðinu þá sýnist Cpu
+# svo þarftu að þrífa á viftu og innan á Cpu,
+# þegar allt það er búið þá
+# setjum við viftuna á móðurborðinu
 og tökum ramið úr Möðurborðinu
-svo passaru að afturtenginginn sem er aftan á tölvunni sé á réttum stað þegar þú reynir að skrúa móður borðið aftur.
-getur líka sett ssd í botnin á kassanum.
-svo setjum við rammið (1 eða 2) í sama litarseríu.
-svo tökum við snúrurnar á alla sýna staða (Allir pinnar líta öðruvísi út á álagi)
+# svo passaru að afturtenginginn sem er aftan á tölvunni sé á réttum stað þegar þú reynir að skrúa móður borðið aftur.
+# getur líka sett ssd í botnin á kassanum.
+# svo setjum við rammið (1 eða 2) í sama litarseríu.
+# svo tökum við snúrurnar á alla sýna staða (Allir pinnar líta öðruvísi út á álagi)
 ### Listi yfir vélbúnað
-#Meðan við hvað stendur á B8 Anniversary edition
+# Meðan við hvað stendur á B8 Anniversary edition
 
 Platform 
 •	 ATX Form Factor
