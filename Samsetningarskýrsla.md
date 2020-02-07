@@ -2,7 +2,7 @@
 
 
 
-## Lýsing á samsetningu 500 orð
+## Lýsing á samsetningu
 
 það þarf allt að vera ótengt rafmagni annars er ekki hægt að samsetja.
 Náði í amper band og setti það á. Skrúar út stóru skrúrunar sem voru að halda kassanum opnum.
